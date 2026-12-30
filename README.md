@@ -28,7 +28,7 @@ Software made with other developers: https://github.com/igully/DOS/tree/main/Wit
 
 DOS distributions I have supported:
 ----------------------------------
-IONDOS -> (NOT AVAILABLE YET!)
+IONDOS -> https://archive.org/details/iondos-release-01-2027
 
 MiNiDOS -> https://archive.org/details/minidos-003
 
